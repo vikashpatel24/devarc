@@ -133,3 +133,4 @@ The animations use Framer Motion's `motion.line`, `motion.circle`, and `motion.g
 - Built as a personal training tool — feel free to fork and personalize
 
 **Disclaimer:** Not medical advice. Consult a doctor before starting any new exercise program.
+
