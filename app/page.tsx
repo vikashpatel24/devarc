@@ -27,7 +27,7 @@ export default function Home() {
               <span className="text-shimmer">dev arc.</span>
             </h1>
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-10">
-              A 7-day bodyweight plan that fits between standups — engineered to undo 8 hours in a
+              A 7-day bodyweight plan that fits between standups - engineered to undo 8 hours in a
               chair. Animated demos, form notes, no equipment. Free forever.
             </p>
             <div className="flex items-center justify-center gap-3 flex-wrap">
@@ -176,7 +176,7 @@ export default function Home() {
               "Stand up and move every 45 minutes (set a timer)",
               "10 squats + 5 neck rolls + 5 shoulder rolls",
               "20-20-20 rule: every 20 min, look 20 ft away for 20 sec",
-              "Set screen at eye level — prevents tech neck",
+              "Set screen at eye level - prevents tech neck",
             ].map((t) => (
               <Card key={t} className="p-4 flex items-start gap-3 bg-card/50">
                 <div className="rounded-full bg-emerald-500/10 text-emerald-400 p-1 mt-0.5">

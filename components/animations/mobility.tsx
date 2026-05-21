@@ -23,7 +23,7 @@ import {
 // nearly straight with a tiny soft bend at full fold.
 export function StretchAnim() {
   const DUR = 4;
-  // Geometry — feet planted on the ground.
+  // Geometry - feet planted on the ground.
   const HIP_X = 200;
   const ANKLE_Y = GROUND_Y;
   const HIP_Y = ANKLE_Y - SIZE.shin - SIZE.thigh; // 146
@@ -59,7 +59,7 @@ export function StretchAnim() {
         <Foot />
       </At>
 
-      {/* Legs — anchored at hip. Slight bend at fold; otherwise straight.
+      {/* Legs - anchored at hip. Slight bend at fold; otherwise straight.
           We don't translate the hip, so the leg root stays still and
           the shins continue to land at the ground (with a tiny knee push
           forward only at full fold which is biomechanically accurate). */}
@@ -121,7 +121,7 @@ export function StretchAnim() {
 
               {/* Shoulders sit just below the top of the spine (in the
                   flipped frame, "below the top" means slightly less y).
-                  Arms hang opposite of the spine direction — i.e. "down"
+                  Arms hang opposite of the spine direction - i.e. "down"
                   in world frame. In the flipped frame, that's a 180°
                   rotation so arms extend +y again? No: spine extends +y
                   (which is world-up). Arms hang world-down = flipped-(-y).
@@ -186,7 +186,7 @@ export function StretchAnim() {
 export function WalkAnim() {
   const DUR = 1.4;
 
-  // Geometry — average standing pose. Feet on the ground at GROUND_Y.
+  // Geometry - average standing pose. Feet on the ground at GROUND_Y.
   const CENTER_X = 200;
   const HIP_Y = GROUND_Y - SIZE.shin - SIZE.thigh; // 146
   const NECK_TOP_Y = HIP_Y - SIZE.torso;            // 90
@@ -208,11 +208,11 @@ export function WalkAnim() {
   const nearThigh = [22, 0, -18, 12, 22];
   const nearShin = [5, 12, 40, 65, 5];
 
-  // FAR leg: half-cycle phase shift — exactly opposite gait phase.
+  // FAR leg: half-cycle phase shift - exactly opposite gait phase.
   const farThigh = [-18, 12, 22, 0, -18];
   const farShin = [40, 65, 5, 12, 40];
 
-  // Arms — swing in opposition to ipsilateral leg. The NEAR arm swings
+  // Arms - swing in opposition to ipsilateral leg. The NEAR arm swings
   // opposite to the NEAR leg => phase-shifted by half a cycle.
   // 0 = hangs straight down. Positive = forward (CCW since figure faces right).
   const nearShoulder = [-25, 0, 25, 0, -25]; // back at heel-strike, forward at toe-off
@@ -221,7 +221,7 @@ export function WalkAnim() {
   const farShoulder = [25, 0, -25, 0, 25];
   const farElbow = [15, 25, 10, 25, 15];
 
-  // Foot rotation — heel-toe transitions in world frame. The total world
+  // Foot rotation - heel-toe transitions in world frame. The total world
   // rotation of the foot = thigh + shin + foot. To get the foot looking
   // approximately horizontal during ground contact (with subtle heel/toe
   // pitch) we counter most of the shin rotation.
@@ -253,9 +253,9 @@ export function WalkAnim() {
           times: bobTimes,
         }}
       >
-        {/* Torso + head — anchored at neck top, spine extends down */}
+        {/* Torso + head - anchored at neck top, spine extends down */}
         <At x={CENTER_X} y={NECK_TOP_Y}>
-          {/* Slight torso lean forward — walkers lean ~3° */}
+          {/* Slight torso lean forward - walkers lean ~3° */}
           <Rot deg={-3}>
             <Torso />
             <At x={0} y={-SIZE.neck - SIZE.head + 2}>
@@ -323,25 +323,25 @@ export function WalkAnim() {
 // by parenting the head inside a group whose rotation is animated linearly
 // 0 -> 360, with the head offset along +y from the pivot.
 export function NeckRollAnim() {
-  // Geometry — facing the viewer, symmetric pose. Sized so feet land
+  // Geometry - facing the viewer, symmetric pose. Sized so feet land
   // exactly on GROUND_Y.
   const CENTER_X = 200;
   const ANKLE_Y = GROUND_Y;                          // 230
   const HIP_Y = ANKLE_Y - SIZE.shin - SIZE.thigh;    // 146
   const NECK_TOP_Y = HIP_Y - SIZE.torso;             // 90
 
-  // Head offset radius from the pivot — equal to the neck length plus the
+  // Head offset radius from the pivot - equal to the neck length plus the
   // head radius so the bottom of the head sits just above the neck base.
   const HEAD_OFFSET = SIZE.neck + SIZE.head;
 
-  // Very subtle chest sway from breathing — keeps it from feeling frozen.
+  // Very subtle chest sway from breathing - keeps it from feeling frozen.
   const breath = [0, -1, 0];
 
   return (
     <FigureFrame>
       <Shadow cx={CENTER_X} rx={58} opacity={0.16} />
 
-      {/* Feet planted — front-facing, toes point outward slightly */}
+      {/* Feet planted - front-facing, toes point outward slightly */}
       <At x={CENTER_X - 10} y={ANKLE_Y}>
         <Rot deg={170}>
           <Foot />
@@ -355,7 +355,7 @@ export function NeckRollAnim() {
 
       {/* Whole body breathes gently */}
       <motion.g animate={{ y: breath }} transition={loop(3.6)}>
-        {/* Legs — anchored at hips, slight stance width */}
+        {/* Legs - anchored at hips, slight stance width */}
         <At x={CENTER_X - 7} y={HIP_Y}>
           <Bone length={SIZE.thigh} width={SIZE.thighW} />
           <At x={0} y={SIZE.thigh}>
@@ -369,12 +369,12 @@ export function NeckRollAnim() {
           </At>
         </At>
 
-        {/* Torso — neck top down to hips */}
+        {/* Torso - neck top down to hips */}
         <At x={CENTER_X} y={NECK_TOP_Y}>
           <Torso />
         </At>
 
-        {/* Arms hanging naturally at sides — slightly out at the shoulder */}
+        {/* Arms hanging naturally at sides - slightly out at the shoulder */}
         <At x={CENTER_X - 11} y={NECK_TOP_Y + 6}>
           <Rot deg={10}>
             <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
@@ -402,7 +402,7 @@ export function NeckRollAnim() {
           </Rot>
         </At>
 
-        {/* Head — orbits around the neck base. A parent group rotates 0->360
+        {/* Head - orbits around the neck base. A parent group rotates 0->360
             linearly; the head sits offset along +y so it traces a circle.
             We also counter-rotate the head itself so it stays upright. */}
         <At x={CENTER_X} y={NECK_TOP_Y}>
@@ -410,14 +410,14 @@ export function NeckRollAnim() {
             animate={{ rotate: 360 }}
             transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
           >
-            {/* Head offset upward from the pivot — in our convention, "up" is
+            {/* Head offset upward from the pivot - in our convention, "up" is
                 negative y. The Rot 180 below flips +y into -y, so a +y offset
                 means "above" the pivot. */}
             <g transform={`translate(0 ${-HEAD_OFFSET})`}>
-              {/* Counter-rotate so the head doesn't tumble — but we want a
+              {/* Counter-rotate so the head doesn't tumble - but we want a
                   subtle "follow" tilt so it feels like a real neck roll, not
                   a planet orbit. We achieve this by leaving a small ~0 tilt:
-                  since Head is a circle this is purely cosmetic — but the
+                  since Head is a circle this is purely cosmetic - but the
                   visible roll comes from the orbiting offset itself. */}
               <Head />
             </g>

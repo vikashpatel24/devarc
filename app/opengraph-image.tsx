@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "DevArc — The home workout for devs";
+export const alt = "DevArc - The home workout for devs";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -43,7 +43,7 @@ export default async function OG() {
           }}
         />
 
-        {/* top bar — logo + badge */}
+        {/* top bar - logo + badge */}
         <div
           style={{
             display: "flex",

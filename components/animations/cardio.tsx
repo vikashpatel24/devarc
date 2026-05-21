@@ -105,7 +105,7 @@ export function BurpeeAnim() {
               </At>
             </Joint>
 
-            {/* Far arm — same motion, dimmed */}
+            {/* Far arm - same motion, dimmed */}
             <Joint rotate={ARM_UP} duration={DUR} ease="easeInOut">
               <Bone length={SIZE.upperArm} width={SIZE.upperArmW} opacity={0.55} />
               <At x={0} y={SIZE.upperArm}>
@@ -150,7 +150,7 @@ export function MountainClimberAnim() {
 
   return (
     <FigureFrame>
-      {/* Shadow stretched along the body — slight breathe */}
+      {/* Shadow stretched along the body - slight breathe */}
       <motion.g
         animate={{ rx: [85, 80, 85, 80, 85] }}
         transition={loop(DUR)}
@@ -158,7 +158,7 @@ export function MountainClimberAnim() {
         <Shadow cx={(HIP_X + SHOULDER_X) / 2 + 10} rx={85} opacity={0.14} />
       </motion.g>
 
-      {/* Static plank body — torso extends right from hip */}
+      {/* Static plank body - torso extends right from hip */}
       <At x={HIP_X} y={HIP_Y}>
         <Rot deg={-90}>
           <Bone length={SHOULDER_X - HIP_X} width={SIZE.torsoW - 2} />
@@ -175,9 +175,9 @@ export function MountainClimberAnim() {
         <Leg thigh={NEAR_THIGH} shin={NEAR_SHIN} duration={DUR} />
       </At>
 
-      {/* Arms — straight down from shoulder to floor (static, supports the plank) */}
+      {/* Arms - straight down from shoulder to floor (static, supports the plank) */}
       <At x={SHOULDER_X} y={HIP_Y}>
-        {/* Near arm — vertical down */}
+        {/* Near arm - vertical down */}
         <Rot deg={0}>
           <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
           <At x={0} y={SIZE.upperArm}>
@@ -191,7 +191,7 @@ export function MountainClimberAnim() {
         </Rot>
       </At>
       <At x={SHOULDER_X - 6} y={HIP_Y}>
-        {/* Far arm — vertical down, dimmed */}
+        {/* Far arm - vertical down, dimmed */}
         <Rot deg={0}>
           <Bone length={SIZE.upperArm} width={SIZE.upperArmW} opacity={0.55} />
           <At x={0} y={SIZE.upperArm}>
@@ -233,7 +233,7 @@ export function JumpSquatAnim() {
 
   // Arms: +45 = swung back-down (loaded). 0 = vertical down. -180 = overhead.
   // World values; legs/arms are children of spine so subtract spine rot for local.
-  // But arms here are inside the spine group — keeping math simple, we choose local values
+  // But arms here are inside the spine group - keeping math simple, we choose local values
   // that give the desired world arc. With spine ~180-200, local = world - spine.
   //   compress:  world +45  - spine 200 = local -155  (= 205)
   //   launch:    world -45  - spine 185 = local -230 (= 130)
@@ -293,7 +293,7 @@ export function JumpSquatAnim() {
             </At>
           </Joint>
 
-          {/* Legs — anchored at pelvis */}
+          {/* Legs - anchored at pelvis */}
           <Leg thigh={THIGH_FAR} shin={SHIN_FAR} duration={DUR} side={0.55} />
           <Leg thigh={THIGH_NEAR} shin={SHIN_NEAR} duration={DUR} />
         </At>
@@ -352,7 +352,7 @@ export function HighKneesAnim() {
         transition={{ duration: DUR, repeat: Infinity, ease: "easeInOut", times: TIMES }}
       >
         <At x={200} y={143}>
-          {/* Spine — standing tall, very slight forward lean */}
+          {/* Spine - standing tall, very slight forward lean */}
           <Rot deg={183}>
             <Bone length={SIZE.torso} width={SIZE.torsoW} />
             <At x={0} y={SIZE.torso}>

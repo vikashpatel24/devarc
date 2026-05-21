@@ -33,7 +33,7 @@ export function SquatAnim() {
   // For the squat the knee tracks forward over the toes, so the thigh tilts forward
   // (negative). The shin counter-rotates (positive relative to the thigh) by a larger
   // amount so the shin returns close to vertical and the foot stays roughly planted.
-  // Knee flexion (sum of shin rel) ≈ 95° at the bottom — a realistic deep squat.
+  // Knee flexion (sum of shin rel) ≈ 95° at the bottom - a realistic deep squat.
   const thighA = [0, -50, 0];
   const shinA = [0, 95, 0];
 
@@ -62,7 +62,7 @@ export function SquatAnim() {
             </At>
             {/* Shoulders are near the top of the torso */}
             <At x={0} y={-SIZE.torso + 4}>
-              {/* Near arm — hangs down at the top, swings forward for balance at the bottom */}
+              {/* Near arm - hangs down at the top, swings forward for balance at the bottom */}
               <Arm
                 upper={[5, -75, 5]}
                 fore={[-5, -10, -5]}
@@ -103,7 +103,7 @@ export function SquatAnim() {
 // =================== REVERSE LUNGE ===================
 // Side view. Standing tall, then step one foot back into a long stride.
 // Back knee dips close to floor; front shin stays roughly vertical.
-// Alternates sides — each side gets half the cycle.
+// Alternates sides - each side gets half the cycle.
 export function LungeAnim() {
   const DUR = 4.4;
   const HIP_X = 200;
@@ -124,8 +124,8 @@ export function LungeAnim() {
   // Hip vertical motion: drops on each lunge
   const hipY = [0, DROP, 0, DROP, 0];
 
-  // Each leg alternates between the BACK pose (thigh +50, shin -60 — heel raised,
-  // toe just off the floor) and the FRONT pose (thigh -45, shin +59 — knee over toe,
+  // Each leg alternates between the BACK pose (thigh +50, shin -60 - heel raised,
+  // toe just off the floor) and the FRONT pose (thigh -45, shin +59 - knee over toe,
   // foot planted). At the standing frames both legs are vertical (0/0).
   const rightThigh = [0, 50, 0, -45, 0];
   const rightShin = [0, -60, 0, 59, 0];
@@ -156,7 +156,7 @@ export function LungeAnim() {
             </At>
             {/* Shoulders */}
             <At x={0} y={-SIZE.torso + 4}>
-              {/* Near arm — gentle forward swing during the lunge dip */}
+              {/* Near arm - gentle forward swing during the lunge dip */}
               <motion.g
                 animate={{ rotate: [10, -35, 10, -35, 10] }}
                 transition={{ duration: DUR, repeat: Infinity, ease: "easeInOut", times }}
@@ -174,7 +174,7 @@ export function LungeAnim() {
                   </motion.g>
                 </At>
               </motion.g>
-              {/* Far arm — faded */}
+              {/* Far arm - faded */}
               <motion.g
                 animate={{ rotate: [-10, 30, -10, 30, -10] }}
                 transition={{ duration: DUR, repeat: Infinity, ease: "easeInOut", times }}
@@ -194,7 +194,7 @@ export function LungeAnim() {
         </At>
       </motion.g>
 
-      {/* Legs — hip translates with body */}
+      {/* Legs - hip translates with body */}
       <motion.g
         animate={{ y: hipY }}
         transition={{ duration: DUR, repeat: Infinity, ease: "easeInOut", times }}
@@ -257,8 +257,8 @@ export function BulgarianSplitAnim() {
   const HIP_Y_TOP = 142;
   const DROP = 28;
 
-  // Bench geometry — drawn as a faint line at y ~ 200. The back foot rests on the
-  // bench top — we size and position it so the foot endpoint lands between X1 and X2.
+  // Bench geometry - drawn as a faint line at y ~ 200. The back foot rests on the
+  // bench top - we size and position it so the foot endpoint lands between X1 and X2.
   const BENCH_Y = 200;
   const BENCH_X1 = 90;
   const BENCH_X2 = 180;
@@ -326,7 +326,7 @@ export function BulgarianSplitAnim() {
         transition={loop(DUR)}
       >
         <At x={HIP_X} y={HIP_Y_TOP}>
-          {/* Torso — slight forward lean at the bottom */}
+          {/* Torso - slight forward lean at the bottom */}
           <Joint rotate={[-5, -18, -5]} duration={DUR}>
             <Rot deg={180}>
               <Bone length={SIZE.torso} width={SIZE.torsoW - 2} />
@@ -336,7 +336,7 @@ export function BulgarianSplitAnim() {
             </At>
             {/* Shoulders */}
             <At x={0} y={-SIZE.torso + 4}>
-              {/* Near arm — relaxed at the side, hands clasped in front */}
+              {/* Near arm - relaxed at the side, hands clasped in front */}
               <Joint rotate={[18, 8, 18]} duration={DUR}>
                 <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
                 <At x={0} y={SIZE.upperArm}>
@@ -348,7 +348,7 @@ export function BulgarianSplitAnim() {
                   </Joint>
                 </At>
               </Joint>
-              {/* Far arm — faded */}
+              {/* Far arm - faded */}
               <Joint rotate={[18, 8, 18]} duration={DUR}>
                 <Bone length={SIZE.upperArm} width={SIZE.upperArmW} opacity={0.55} />
                 <At x={0} y={SIZE.upperArm}>
@@ -362,13 +362,13 @@ export function BulgarianSplitAnim() {
         </At>
       </motion.g>
 
-      {/* Legs — hip translates with body */}
+      {/* Legs - hip translates with body */}
       <motion.g
         animate={{ y: [0, DROP, 0] }}
         transition={loop(DUR)}
       >
         <At x={HIP_X} y={HIP_Y_TOP}>
-          {/* Back leg — faded since it's the far/anatomically supporting leg */}
+          {/* Back leg - faded since it's the far/anatomically supporting leg */}
           <At x={-4} y={0}>
             <Joint rotate={backThigh} duration={DUR}>
               <Bone length={SIZE.thigh} width={SIZE.thighW} opacity={0.55} />
@@ -432,7 +432,7 @@ export function GluteBridgeAnim() {
         <Shadow cx={200} rx={80} />
       </motion.g>
 
-      {/* Head — rests on the floor */}
+      {/* Head - rests on the floor */}
       <At x={SHOULDER_X + SIZE.head + 6} y={SHOULDER_Y - SIZE.head + 4}>
         <Head r={SIZE.head} />
       </At>
@@ -445,7 +445,7 @@ export function GluteBridgeAnim() {
       </g>
 
       {/* Torso bone: shoulder (right) to hip (left). We draw it as a line so we can
-          animate both endpoints — the hip endpoint lifts. */}
+          animate both endpoints - the hip endpoint lifts. */}
       <motion.line
         x1={SHOULDER_X - 16}
         y1={SHOULDER_Y}
@@ -459,7 +459,7 @@ export function GluteBridgeAnim() {
 
       {/* Thigh: hip to knee. Knee stays at (KNEE_X, GROUND_Y - 48ish) but actually
           the knee is roughly above the foot when hips are up. We hold knee X fixed
-          and let the y move with the hip — knee follows the same vertical motion
+          and let the y move with the hip - knee follows the same vertical motion
           since hip-knee-foot forms a triangle and the foot is planted. */}
       <motion.line
         x1={210}
@@ -486,12 +486,12 @@ export function GluteBridgeAnim() {
         strokeLinecap="round"
       />
 
-      {/* Foot — flat on the ground */}
+      {/* Foot - flat on the ground */}
       <g transform={`translate(${FOOT_X - 4} ${GROUND_Y - 3})`}>
         <Foot flip />
       </g>
 
-      {/* Arms resting at the sides — two short capsules along the floor */}
+      {/* Arms resting at the sides - two short capsules along the floor */}
       <g transform={`translate(${SHOULDER_X - 30} ${SHOULDER_Y + 6})`}>
         <Rot deg={-90}>
           <Bone length={SIZE.upperArm + SIZE.forearm - 8} width={SIZE.upperArmW - 2} opacity={0.55} />
@@ -521,7 +521,7 @@ export function WallSitAnim() {
   // Knees: thigh = SIZE.thigh horizontal -> KNEE_X
   const KNEE_X = HIP_X + SIZE.thigh;
   const KNEE_Y = HIP_Y;
-  // Shins drop straight down — foot at KNEE_X, GROUND_Y
+  // Shins drop straight down - foot at KNEE_X, GROUND_Y
   const FOOT_X = KNEE_X;
 
   return (
@@ -567,7 +567,7 @@ export function WallSitAnim() {
 
           {/* Shoulders near the top of the torso */}
           <At x={0} y={-SIZE.torso + 6}>
-            {/* Near arm rests on top of the thigh — upper arm points down-forward,
+            {/* Near arm rests on top of the thigh - upper arm points down-forward,
                 forearm bends back along the thigh. */}
             <Rot deg={-30}>
               <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
@@ -580,7 +580,7 @@ export function WallSitAnim() {
                 </Rot>
               </At>
             </Rot>
-            {/* Far arm — same pose, faded */}
+            {/* Far arm - same pose, faded */}
             <Rot deg={-30}>
               <Bone length={SIZE.upperArm} width={SIZE.upperArmW} opacity={0.55} />
               <At x={0} y={SIZE.upperArm}>
@@ -591,7 +591,7 @@ export function WallSitAnim() {
             </Rot>
           </At>
 
-          {/* THIGHS — horizontal forward (rotate 90 deg so bone points right) */}
+          {/* THIGHS - horizontal forward (rotate 90 deg so bone points right) */}
           {/* Far thigh */}
           <Rot deg={-92}>
             <Bone length={SIZE.thigh} width={SIZE.thighW} opacity={0.55} />
@@ -602,7 +602,7 @@ export function WallSitAnim() {
           </Rot>
         </At>
 
-        {/* SHINS — straight down from the knee to the foot */}
+        {/* SHINS - straight down from the knee to the foot */}
         <At x={KNEE_X - 1} y={KNEE_Y + 3}>
           <Bone length={GROUND_Y - KNEE_Y - 10} width={SIZE.shinW} opacity={0.55} />
         </At>
@@ -633,13 +633,13 @@ export function CalfRaiseAnim() {
   const HIP_X = 200;
   const HIP_Y = 142;
 
-  // Stance — feet just outside the hips
+  // Stance - feet just outside the hips
   const NEAR_X = HIP_X + 10;
   const FAR_X = HIP_X - 10;
 
   // The whole standing figure (head/torso/arms/thighs/shins) translates up
   // as the heels rise. The toes stay anchored on the ground, so the foot rotates
-  // (pivot at the toe) — we model that by rotating the foot graphic around its
+  // (pivot at the toe) - we model that by rotating the foot graphic around its
   // toe end.
   return (
     <FigureFrame>
@@ -668,7 +668,7 @@ export function CalfRaiseAnim() {
 
           {/* Shoulders */}
           <At x={0} y={-SIZE.torso + 4}>
-            {/* Near arm — slight outward extension as the body rises */}
+            {/* Near arm - slight outward extension as the body rises */}
             <Rot deg={-12}>
               <Joint rotate={[0, 6, 0]} duration={DUR}>
                 <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
@@ -682,7 +682,7 @@ export function CalfRaiseAnim() {
                 </At>
               </Joint>
             </Rot>
-            {/* Far arm — mirrored, faded */}
+            {/* Far arm - mirrored, faded */}
             <Rot deg={12}>
               <Joint rotate={[0, -6, 0]} duration={DUR}>
                 <Bone length={SIZE.upperArm} width={SIZE.upperArmW} opacity={0.55} />
@@ -698,7 +698,7 @@ export function CalfRaiseAnim() {
             </Rot>
           </At>
 
-          {/* THIGHS + SHINS — near vertical, slight outward splay. Feet draw flat
+          {/* THIGHS + SHINS - near vertical, slight outward splay. Feet draw flat
               on the ground when standing; they tilt onto the toes at the top of the
               raise so the heel appears to lift. */}
           <At x={10} y={0}>
@@ -709,7 +709,7 @@ export function CalfRaiseAnim() {
                   <Bone length={SIZE.shin} width={SIZE.shinW} />
                   <At x={0} y={SIZE.shin}>
                     {/* Foot pivot: a positive rotation pulls the heel (negative-x end)
-                        upward while the toe (positive-x end) sinks toward the floor —
+                        upward while the toe (positive-x end) sinks toward the floor -
                         which combined with the body's lift looks like a heel-raise. */}
                     <Joint rotate={[0, 38, 0]} duration={DUR}>
                       <Foot />

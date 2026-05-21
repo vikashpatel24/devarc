@@ -21,7 +21,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const exercise = getExerciseBySlug(slug);
   if (!exercise) return {};
-  const title = `${exercise.name} — How to do it`;
+  const title = `${exercise.name} - How to do it`;
   // first ~155 chars of description for SEO snippet sweet spot
   const description = exercise.description.length > 158
     ? exercise.description.slice(0, 155).trimEnd() + "…"

@@ -60,7 +60,7 @@ export interface DayBlock {
 export interface Day {
   slug: string;
   name: string; // "Monday"
-  focus: string; // "Push — Chest, Shoulders, Triceps"
+  focus: string; // "Push - Chest, Shoulders, Triceps"
   emoji: string;
   intensity: "Light" | "Moderate" | "Hard" | "Rest";
   estMinutes: number;
@@ -83,11 +83,11 @@ export const exercises: Record<string, Exercise> = {
     howTo: [
       "Place hands shoulder-width apart, fingers spread, directly under your shoulders.",
       "Brace your core like someone's about to punch you in the stomach. Squeeze glutes.",
-      "Lower your chest until it's a fist-height from the floor — controlled, ~2 seconds.",
+      "Lower your chest until it's a fist-height from the floor - controlled, ~2 seconds.",
       "Push through your palms, fully extending arms at the top without locking out.",
     ],
     notes: [
-      "Keep your body in one straight line — no sagging hips, no piked butt.",
+      "Keep your body in one straight line - no sagging hips, no piked butt.",
       "Elbows should track at ~45° to your torso, not flared at 90°.",
       "Breathe in on the way down, out as you push up.",
     ],
@@ -115,9 +115,9 @@ export const exercises: Record<string, Exercise> = {
       "Push back up to the start, fully extending your arms.",
     ],
     notes: [
-      "Keep your hips stacked over your shoulders — the more vertical, the harder.",
+      "Keep your hips stacked over your shoulders - the more vertical, the harder.",
       "Elevate your feet on a couch/bed for extra difficulty.",
-      "Look at your feet, not at the floor — protects your neck.",
+      "Look at your feet, not at the floor - protects your neck.",
     ],
     mistakes: [
       "Letting hips drop into a plank → this turns it into a regular push-up.",
@@ -134,7 +134,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Triceps", "Inner chest", "Shoulders"],
     difficulty: 3,
     description:
-      "Place your hands close together to form a diamond — this hammers your triceps. Excellent for arm definition and pressing strength.",
+      "Place your hands close together to form a diamond - this hammers your triceps. Excellent for arm definition and pressing strength.",
     howTo: [
       "Get into a push-up position. Place hands directly under your chest with thumbs and index fingers touching, forming a diamond.",
       "Keep elbows tucked close to your ribs as you lower.",
@@ -142,7 +142,7 @@ export const exercises: Record<string, Exercise> = {
       "Press explosively back to start.",
     ],
     notes: [
-      "Elbows stay close — they should brush your sides, not flare out.",
+      "Elbows stay close - they should brush your sides, not flare out.",
       "If wrists hurt, do these on push-up handles or on your fists.",
     ],
     mistakes: [
@@ -160,7 +160,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Core", "Shoulders", "Glutes"],
     difficulty: 1,
     description:
-      "An isometric core hold that teaches your body to brace — exactly what you need for every other exercise and for surviving long coding sessions.",
+      "An isometric core hold that teaches your body to brace - exactly what you need for every other exercise and for surviving long coding sessions.",
     howTo: [
       "Lie face down. Place forearms on the floor, elbows under shoulders.",
       "Push up onto toes so your body forms a straight line from head to heels.",
@@ -169,7 +169,7 @@ export const exercises: Record<string, Exercise> = {
     ],
     notes: [
       "If form breaks before time is up, that's where your real plank ends. Note the time and beat it next session.",
-      "Quality over quantity — 45 sec of perfect plank beats 2 min of sagging.",
+      "Quality over quantity - 45 sec of perfect plank beats 2 min of sagging.",
     ],
     mistakes: [
       "Butt in the air → drop hips until straight.",
@@ -186,7 +186,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Core", "Shoulders", "Anti-rotation"],
     difficulty: 2,
     description:
-      "A plank that fights rotation. Each tap forces your core to resist twisting — exactly the stability your spine needs after 8 hours in a chair.",
+      "A plank that fights rotation. Each tap forces your core to resist twisting - exactly the stability your spine needs after 8 hours in a chair.",
     howTo: [
       "Start in a high plank position (arms straight, hands under shoulders).",
       "Widen your feet slightly to create a stable base.",
@@ -194,7 +194,7 @@ export const exercises: Record<string, Exercise> = {
       "Return, then tap with the other hand. Keep hips perfectly still.",
     ],
     notes: [
-      "Imagine balancing a glass of water on your lower back — don't spill it.",
+      "Imagine balancing a glass of water on your lower back - don't spill it.",
       "Slow taps > fast taps. The harder you fight rotation, the more your core works.",
     ],
     mistakes: [
@@ -220,8 +220,8 @@ export const exercises: Record<string, Exercise> = {
     ],
     notes: [
       "Start with short holds (10 sec) and add 5 sec each session.",
-      "Press the ground hard — active shoulders, not collapsed.",
-      "Come down controlled — walk feet down the wall, don't fall.",
+      "Press the ground hard - active shoulders, not collapsed.",
+      "Come down controlled - walk feet down the wall, don't fall.",
     ],
     mistakes: [
       "Banana back (arched lower back) → squeeze glutes and ribs down.",
@@ -267,7 +267,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Lower back", "Glutes", "Rear delts"],
     difficulty: 1,
     description:
-      "Strengthens the entire posterior chain — exactly the muscles that weaken from sitting. A non-negotiable for anyone with desk-induced lower back tightness.",
+      "Strengthens the entire posterior chain - exactly the muscles that weaken from sitting. A non-negotiable for anyone with desk-induced lower back tightness.",
     howTo: [
       "Lie face down on the floor, arms extended overhead, legs straight.",
       "Lift arms, chest, and legs off the floor simultaneously.",
@@ -275,7 +275,7 @@ export const exercises: Record<string, Exercise> = {
       "Lower under control.",
     ],
     notes: [
-      "Look at the floor, not forward — keeps your neck neutral.",
+      "Look at the floor, not forward - keeps your neck neutral.",
       "Add a small flutter kick or arm swim to increase difficulty.",
     ],
     mistakes: [
@@ -301,7 +301,7 @@ export const exercises: Record<string, Exercise> = {
     ],
     notes: [
       "Quality > speed. 15 slow reps annihilate 30 fast ones.",
-      "Thumbs pointing up the whole time — opens the chest.",
+      "Thumbs pointing up the whole time - opens the chest.",
     ],
     mistakes: [
       "Letting arms touch the floor → loses tension.",
@@ -326,13 +326,13 @@ export const exercises: Record<string, Exercise> = {
     ],
     notes: [
       "If lower back lifts off floor, the hold is too hard. Bend knees or tuck arms.",
-      "Breathe — short shallow breaths through the brace.",
+      "Breathe - short shallow breaths through the brace.",
     ],
     mistakes: [
       "Lower back arching → tuck pelvis under, knees up if needed.",
       "Chin to chest → look at your toes, neck long.",
     ],
-    swap: "Tuck hold — same position but knees pulled to chest.",
+    swap: "Tuck hold - same position but knees pulled to chest.",
   },
   bicycleCrunch: {
     slug: "bicycle-crunch",
@@ -343,7 +343,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Obliques", "Upper abs", "Hip flexors"],
     difficulty: 2,
     description:
-      "Adds rotation to your core work, which is essential — your abs aren't just for crunching, they twist and resist twisting. Hits the obliques hard.",
+      "Adds rotation to your core work, which is essential - your abs aren't just for crunching, they twist and resist twisting. Hits the obliques hard.",
     howTo: [
       "Lie on your back, hands lightly behind head (don't pull on neck).",
       "Lift shoulders off the floor and bring knees to a tabletop position.",
@@ -373,10 +373,10 @@ export const exercises: Record<string, Exercise> = {
       "Lie on your back, legs straight, hands under your glutes for support.",
       "Press lower back into the floor.",
       "Slowly lift legs to 90° (or as high as you can without lower back lifting).",
-      "Lower legs to just above the floor — don't rest. Repeat.",
+      "Lower legs to just above the floor - don't rest. Repeat.",
     ],
     notes: [
-      "Keep lower back glued to the floor — that's the whole point.",
+      "Keep lower back glued to the floor - that's the whole point.",
       "Tucking knees slightly is fine if straight legs are too hard.",
     ],
     mistakes: [
@@ -402,14 +402,14 @@ export const exercises: Record<string, Exercise> = {
       "Hold as long as form is solid.",
     ],
     notes: [
-      "If no pull-up bar, skip — or use a thick, well-anchored doorframe and TEST it with weight first.",
+      "If no pull-up bar, skip - or use a thick, well-anchored doorframe and TEST it with weight first.",
       "Add a scapular pull (shoulders pulled down, slight pull up) for more activation.",
     ],
     mistakes: [
       "Shoulders shrugged to ears → relax them down and back.",
       "Bouncing or jerking → smooth hang, smooth dismount.",
     ],
-    swap: "Skip if no bar available — do a wall slide instead.",
+    swap: "Skip if no bar available - do a wall slide instead.",
   },
 
   // ============ LEGS ============
@@ -422,7 +422,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Quads", "Glutes", "Hamstrings", "Core"],
     difficulty: 1,
     description:
-      "The most fundamental human movement. Counteracts the damage of sitting — opens hips, strengthens glutes, restores ankle and knee mobility.",
+      "The most fundamental human movement. Counteracts the damage of sitting - opens hips, strengthens glutes, restores ankle and knee mobility.",
     howTo: [
       "Stand with feet shoulder-width apart, toes slightly turned out.",
       "Initiate by pushing hips back like sitting in a chair.",
@@ -430,7 +430,7 @@ export const exercises: Record<string, Exercise> = {
       "Drive through mid-foot, squeeze glutes, stand tall.",
     ],
     notes: [
-      "Knees track in line with toes — they can pass the toes, that's fine, but shouldn't cave inward.",
+      "Knees track in line with toes - they can pass the toes, that's fine, but shouldn't cave inward.",
       "Keep chest up, weight on mid-foot to heels.",
       "Aim for 'ass-to-grass' depth if mobility allows. Deeper = more glute.",
     ],
@@ -449,7 +449,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Quads", "Glutes", "Hamstrings", "Balance"],
     difficulty: 2,
     description:
-      "Unilateral training is a game changer — it fixes left/right imbalances you don't even know you have. Reverse direction is easier on the knees than forward lunges.",
+      "Unilateral training is a game changer - it fixes left/right imbalances you don't even know you have. Reverse direction is easier on the knees than forward lunges.",
     howTo: [
       "Stand tall, feet hip-width apart, hands on hips or in front of you.",
       "Step one foot backward into a long stride.",
@@ -457,7 +457,7 @@ export const exercises: Record<string, Exercise> = {
       "Push off the front heel to return to standing. Switch legs.",
     ],
     notes: [
-      "Front knee stacks over front ankle — don't let it cave or jut way past the toes.",
+      "Front knee stacks over front ankle - don't let it cave or jut way past the toes.",
       "Torso stays upright, not folded forward.",
       "Step long enough that the front shin is roughly vertical at the bottom.",
     ],
@@ -483,7 +483,7 @@ export const exercises: Record<string, Exercise> = {
       "Drive through front heel back to standing.",
     ],
     notes: [
-      "If you wobble, you're either too close to the bench or weak in the stabilizers — both improve with practice.",
+      "If you wobble, you're either too close to the bench or weak in the stabilizers - both improve with practice.",
       "Lean torso slightly forward to emphasize glutes; stay more upright for quads.",
     ],
     mistakes: [
@@ -505,7 +505,7 @@ export const exercises: Record<string, Exercise> = {
     howTo: [
       "Lie on your back, knees bent, feet flat on the floor close to your butt.",
       "Drive heels into the floor, lift hips toward the ceiling.",
-      "Squeeze glutes HARD at the top — this is the whole point.",
+      "Squeeze glutes HARD at the top - this is the whole point.",
       "Lower under control without letting hips touch.",
     ],
     notes: [
@@ -529,7 +529,7 @@ export const exercises: Record<string, Exercise> = {
       "Isometric quad torture. Builds endurance and tendon strength. The burn at 30 seconds is real.",
     howTo: [
       "Stand with back against a wall, feet about 2 ft from the wall.",
-      "Slide down until thighs are parallel to the floor — like sitting in an invisible chair.",
+      "Slide down until thighs are parallel to the floor - like sitting in an invisible chair.",
       "Knees at 90°, back flat against wall.",
       "Hold. Breathe. Resist the urge to die.",
     ],
@@ -551,7 +551,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Calves"],
     difficulty: 1,
     description:
-      "Calves get ignored, but they matter — they pump blood back up from your feet (literally a 'second heart'). Especially important if you sit a lot.",
+      "Calves get ignored, but they matter - they pump blood back up from your feet (literally a 'second heart'). Especially important if you sit a lot.",
     howTo: [
       "Stand tall, feet hip-width apart. Optional: hold a wall for balance.",
       "Slowly rise onto the balls of your feet.",
@@ -559,7 +559,7 @@ export const exercises: Record<string, Exercise> = {
       "Lower slowly until heels nearly touch the floor.",
     ],
     notes: [
-      "Pause for 1-2 seconds at the top — full contraction.",
+      "Pause for 1-2 seconds at the top - full contraction.",
       "Do these off a step for greater range of motion.",
       "Single-leg version doubles the difficulty.",
     ],
@@ -579,7 +579,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Full body", "Cardio", "Conditioning"],
     difficulty: 3,
     description:
-      "Hate them, love them — burpees are unmatched for full-body conditioning. They wreck you in 40 seconds and leave nothing untrained.",
+      "Hate them, love them - burpees are unmatched for full-body conditioning. They wreck you in 40 seconds and leave nothing untrained.",
     howTo: [
       "Stand tall. Drop hands to the floor.",
       "Kick or step feet back into a plank.",
@@ -587,7 +587,7 @@ export const exercises: Record<string, Exercise> = {
       "Jump feet forward to hands, then explode up into a jump with arms overhead.",
     ],
     notes: [
-      "Pace yourself — if you blow up in round 1, you lose. Steady rhythm.",
+      "Pace yourself - if you blow up in round 1, you lose. Steady rhythm.",
       "Land softly from the jump; absorb through bent knees.",
     ],
     mistakes: [
@@ -610,11 +610,11 @@ export const exercises: Record<string, Exercise> = {
       "Start in a high plank position.",
       "Drive one knee toward your chest.",
       "Switch legs in a quick, running motion.",
-      "Keep hips level — don't pike up.",
+      "Keep hips level - don't pike up.",
     ],
     notes: [
       "Speed is good, but never at the cost of plank form.",
-      "Stay light on hands — don't sink into your shoulders.",
+      "Stay light on hands - don't sink into your shoulders.",
     ],
     mistakes: [
       "Butt rising up → maintain a flat plank line.",
@@ -638,7 +638,7 @@ export const exercises: Record<string, Exercise> = {
       "Immediately descend back into the squat for the next rep.",
     ],
     notes: [
-      "Soft landing is mandatory — knees absorb, not slam.",
+      "Soft landing is mandatory - knees absorb, not slam.",
       "Arms swing for momentum: down on squat, up on jump.",
     ],
     mistakes: [
@@ -656,7 +656,7 @@ export const exercises: Record<string, Exercise> = {
     targetMuscles: ["Hip flexors", "Calves", "Cardio"],
     difficulty: 2,
     description:
-      "Running in place but with deliberate knee drive — gets your heart rate sky-high in seconds.",
+      "Running in place but with deliberate knee drive - gets your heart rate sky-high in seconds.",
     howTo: [
       "Stand tall, feet hip-width apart.",
       "Drive one knee up to hip height, then the other in a fast alternating motion.",
@@ -664,8 +664,8 @@ export const exercises: Record<string, Exercise> = {
       "Stay on the balls of your feet.",
     ],
     notes: [
-      "Knees should hit hip height — if not, you're just jogging.",
-      "Stay tall — don't fold forward at the waist.",
+      "Knees should hit hip height - if not, you're just jogging.",
+      "Stay tall - don't fold forward at the waist.",
     ],
     mistakes: [
       "Low knees → defeats the whole exercise.",
@@ -694,8 +694,8 @@ export const exercises: Record<string, Exercise> = {
     ],
     notes: [
       "Breathe deep through every hold. Stretching without breath is just stress.",
-      "Mild discomfort is OK; sharp pain is not — back off.",
-      "Don't bounce — hold each stretch still.",
+      "Mild discomfort is OK; sharp pain is not - back off.",
+      "Don't bounce - hold each stretch still.",
     ],
     mistakes: [
       "Rushing through stretches → defeats the purpose.",
@@ -713,14 +713,14 @@ export const exercises: Record<string, Exercise> = {
     description:
       "Don't underestimate this. A brisk walk daily lowers blood pressure, improves mood, and burns fat without taxing recovery.",
     howTo: [
-      "Walk briskly — fast enough that you could talk but couldn't sing.",
+      "Walk briskly - fast enough that you could talk but couldn't sing.",
       "Maintain upright posture, arms swinging naturally.",
       "Keep gaze 10 ft ahead, not at your feet.",
     ],
     notes: [
-      "In Greater Noida summers — go before 7 AM or after 7 PM. Carry water.",
+      "In Greater Noida summers - go before 7 AM or after 7 PM. Carry water.",
       "Try varied terrain (park, slight inclines) for more benefit.",
-      "Use the time for podcasts, music, or just thinking — no phone scrolling.",
+      "Use the time for podcasts, music, or just thinking - no phone scrolling.",
     ],
     mistakes: [
       "Strolling at a chill pace → not enough to count.",
@@ -738,17 +738,17 @@ export const exercises: Record<string, Exercise> = {
     description:
       "Non-negotiable before any workout. Five minutes prevents weeks of injury. Get blood flowing, joints lubricated, nervous system primed.",
     howTo: [
-      "Neck rolls — 30 sec each direction.",
-      "Shoulder rolls — 30 sec each direction.",
-      "Arm circles — 30 sec each direction.",
-      "Hip circles — 30 sec.",
-      "Cat-cow stretch — 1 min.",
-      "Jumping jacks — 1 min.",
-      "Slow bodyweight squats — 20 reps.",
+      "Neck rolls - 30 sec each direction.",
+      "Shoulder rolls - 30 sec each direction.",
+      "Arm circles - 30 sec each direction.",
+      "Hip circles - 30 sec.",
+      "Cat-cow stretch - 1 min.",
+      "Jumping jacks - 1 min.",
+      "Slow bodyweight squats - 20 reps.",
     ],
     notes: [
       "This is mobility + activation, not a stretching session. Move continuously.",
-      "By the end, you should be slightly warm and breathing harder — that's the signal you're ready.",
+      "By the end, you should be slightly warm and breathing harder - that's the signal you're ready.",
     ],
     mistakes: [
       "Skipping it because you're 'pressed for time' → wrecks recovery and risks injury.",
@@ -761,7 +761,7 @@ export const days: Day[] = [
   {
     slug: "monday",
     name: "Monday",
-    focus: "Push — Chest, Shoulders, Triceps",
+    focus: "Push - Chest, Shoulders, Triceps",
     emoji: "💪",
     intensity: "Hard",
     estMinutes: 35,
@@ -780,7 +780,7 @@ export const days: Day[] = [
   {
     slug: "tuesday",
     name: "Tuesday",
-    focus: "Pull + Core — Back, Biceps, Abs",
+    focus: "Pull + Core - Back, Biceps, Abs",
     emoji: "🪢",
     intensity: "Moderate",
     estMinutes: 35,
@@ -798,7 +798,7 @@ export const days: Day[] = [
   {
     slug: "wednesday",
     name: "Wednesday",
-    focus: "Legs — Glutes, Quads, Hamstrings",
+    focus: "Legs - Glutes, Quads, Hamstrings",
     emoji: "🦵",
     intensity: "Hard",
     estMinutes: 40,
@@ -817,11 +817,11 @@ export const days: Day[] = [
   {
     slug: "thursday",
     name: "Thursday",
-    focus: "Mobility + Cardio — Active Recovery",
+    focus: "Mobility + Cardio - Active Recovery",
     emoji: "🧘",
     intensity: "Light",
     estMinutes: 40,
-    blurb: "Active recovery. Walk, stretch, breathe. Your muscles rebuild here — don't sleep on this day.",
+    blurb: "Active recovery. Walk, stretch, breathe. Your muscles rebuild here - don't sleep on this day.",
     blocks: [
       { title: "Cardio", exercises: ["walk"] },
       { title: "Full-body stretch", exercises: ["stretch"] },
@@ -830,7 +830,7 @@ export const days: Day[] = [
   {
     slug: "friday",
     name: "Friday",
-    focus: "Full-Body HIIT — 20 min Finisher",
+    focus: "Full-Body HIIT - 20 min Finisher",
     emoji: "🔥",
     intensity: "Hard",
     estMinutes: 25,
@@ -848,17 +848,17 @@ export const days: Day[] = [
   {
     slug: "saturday",
     name: "Saturday",
-    focus: "Active Rest — Long Walk",
+    focus: "Active Rest - Long Walk",
     emoji: "🚶",
     intensity: "Light",
     estMinutes: 45,
-    blurb: "Get outside. Walk for 45 minutes. No structured workout — just movement and sunlight.",
+    blurb: "Get outside. Walk for 45 minutes. No structured workout - just movement and sunlight.",
     blocks: [{ title: "Movement", exercises: ["walk", "stretch"] }],
   },
   {
     slug: "sunday",
     name: "Sunday",
-    focus: "Rest — Full Recovery",
+    focus: "Rest - Full Recovery",
     emoji: "😴",
     intensity: "Rest",
     estMinutes: 0,

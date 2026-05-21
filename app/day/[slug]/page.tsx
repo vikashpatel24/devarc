@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const day = getDayBySlug(slug);
   if (!day) return {};
-  const title = `${day.name} — ${day.focus}`;
+  const title = `${day.name} - ${day.focus}`;
   const description = day.blurb;
   return {
     title,

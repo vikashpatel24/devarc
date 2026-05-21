@@ -24,7 +24,7 @@ export default function Icon() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* arc — rising curve from lower-left to peak, dropping to lower-right */}
+          {/* arc - rising curve from lower-left to peak, dropping to lower-right */}
           <path
             d="M 10 50 Q 32 8 54 50"
             stroke="white"
@@ -32,7 +32,7 @@ export default function Icon() {
             strokeLinecap="round"
             fill="none"
           />
-          {/* anchor dot at peak — the "personal record" point */}
+          {/* anchor dot at peak - the "personal record" point */}
           <circle cx="32" cy="22" r="3.5" fill="white" />
         </svg>
       </div>

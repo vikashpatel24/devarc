@@ -26,13 +26,13 @@ export function RowAnim() {
   // Door & anchor
   const DOOR_X = 322;
   const ANCHOR_Y = 116;
-  // Heel position — under the doorframe
+  // Heel position - under the doorframe
   const HEEL_X = 298;
   const HEEL_Y = GROUND_Y - 4;
 
   return (
     <FigureFrame>
-      {/* Doorframe — two faint vertical strokes */}
+      {/* Doorframe - two faint vertical strokes */}
       <line
         x1={DOOR_X}
         y1={28}
@@ -65,19 +65,19 @@ export function RowAnim() {
 
       <Shadow cx={HEEL_X - 6} rx={28} opacity={0.16} />
 
-      {/* Feet — toes pointing right toward the door */}
+      {/* Feet - toes pointing right toward the door */}
       <At x={HEEL_X} y={HEEL_Y}>
         <Rot deg={-90}>
           <Foot length={16} />
         </Rot>
       </At>
 
-      {/* Body chain — from heel UP through leg, torso, head.
+      {/* Body chain - from heel UP through leg, torso, head.
           The whole-figure lean animates by the Joint at the ankle.
           At rest: lean back ~30° (body line tilts away from door).
           At peak pull: ~22° (body more upright). */}
       <At x={HEEL_X} y={HEEL_Y}>
-        {/* Ankle joint — body line from heel.
+        {/* Ankle joint - body line from heel.
             Body points up-and-away-from-door. In our convention 0=down, ±180=up.
             We tilt slightly toward "up but leaning left (away from door)".
             Negative side of 180 lean LEFT: e.g. 210 = tilted further from upright. */}
@@ -85,11 +85,11 @@ export function RowAnim() {
           {/* Shin: heel → knee */}
           <Bone length={SIZE.shin} width={SIZE.shinW} />
           <At x={0} y={SIZE.shin}>
-            {/* Knee joint — straight leg with very subtle flex */}
+            {/* Knee joint - straight leg with very subtle flex */}
             <Joint rotate={[0, 3, 0]} duration={DUR}>
               <Bone length={SIZE.thigh} width={SIZE.thighW} />
               <At x={0} y={SIZE.thigh}>
-                {/* Hip — torso continues. Slight hip hinge correction. */}
+                {/* Hip - torso continues. Slight hip hinge correction. */}
                 <Joint rotate={[-2, 3, -2]} duration={DUR}>
                   <Bone length={SIZE.torso} width={SIZE.torsoW - 2} />
                   <At x={0} y={SIZE.torso}>
@@ -98,7 +98,7 @@ export function RowAnim() {
                       <Head r={13} />
                     </At>
 
-                    {/* ARMS — anchored at the shoulder area (top of torso).
+                    {/* ARMS - anchored at the shoulder area (top of torso).
                         At rest: arms extended toward the door (down-and-right from shoulder
                         because the body is leaned). At peak pull: elbows back behind ribs.
                         Mirror push.tsx PushUp arm angle pattern (-95..-55 range) but with
@@ -139,7 +139,7 @@ export function RowAnim() {
         </Joint>
       </At>
 
-      {/* Towel rope — dashed line from anchor toward the hand region.
+      {/* Towel rope - dashed line from anchor toward the hand region.
           We approximate the hand path with a simple two-keyframe animation. */}
       <motion.line
         stroke="currentColor"
@@ -182,19 +182,19 @@ export function SupermanAnim() {
 
       {/* Whole body translates up on the lift */}
       <motion.g animate={{ y: [0, -10, 0] }} transition={loop(DUR)}>
-        {/* Spine — horizontal, head right */}
+        {/* Spine - horizontal, head right */}
         <At x={HIP_X} y={BODY_Y}>
           <Rot deg={-90}>
             <Bone length={SHOULDER_X - HIP_X} width={SIZE.torsoW - 2} />
           </Rot>
 
-          {/* LEGS — extend back (left) from hip. Mirror push.tsx PushUp pattern
+          {/* LEGS - extend back (left) from hip. Mirror push.tsx PushUp pattern
               (legs angled ~245-250°) but animate the lift: at rest legs droop
               slightly below horizontal; on lift, toes rise above horizontal. */}
           <Joint rotate={[252, 240, 252]} duration={DUR}>
             <Bone length={SIZE.thigh} width={SIZE.thighW} />
             <At x={0} y={SIZE.thigh}>
-              {/* Knee — small bend for naturalness */}
+              {/* Knee - small bend for naturalness */}
               <Joint rotate={[2, -4, 2]} duration={DUR}>
                 <Bone length={SIZE.shin} width={SIZE.shinW} />
                 <At x={0} y={SIZE.shin}>
@@ -228,7 +228,7 @@ export function SupermanAnim() {
             <Head r={13} />
           </At>
 
-          {/* ARMS — extend right (overhead). At rest droop slightly below horizontal;
+          {/* ARMS - extend right (overhead). At rest droop slightly below horizontal;
               on lift rise above. Use range similar to PushUp arm upper (-85..-100). */}
           <Joint rotate={[-85, -98, -85]} duration={DUR}>
             <Bone length={SIZE.upperArm} width={SIZE.upperArmW} />
@@ -359,7 +359,7 @@ export function DeadHangAnim() {
 
   return (
     <FigureFrame>
-      {/* Bar — thick line + faint upper rim */}
+      {/* Bar - thick line + faint upper rim */}
       <line
         x1={BAR_X1 - 10}
         y1={BAR_Y - 4}
@@ -408,7 +408,7 @@ export function DeadHangAnim() {
         style={{ transformOrigin: `${GRIP_X}px ${GRIP_Y}px` }}
         transition={loop(4.5)}
       >
-        {/* Near arm — hand at the bar, arm straight down to shoulder. Build
+        {/* Near arm - hand at the bar, arm straight down to shoulder. Build
             from the grip down. */}
         <At x={GRIP_X - 11} y={GRIP_Y}>
           <Hand r={6} />
@@ -433,12 +433,12 @@ export function DeadHangAnim() {
           </At>
         </At>
 
-        {/* Head — between shoulders, just below shoulder line */}
+        {/* Head - between shoulders, just below shoulder line */}
         <At x={GRIP_X} y={GRIP_Y + SIZE.forearm + SIZE.upperArm + 10}>
           <Head r={13} />
         </At>
 
-        {/* Torso — extends down from the neck */}
+        {/* Torso - extends down from the neck */}
         <At x={GRIP_X} y={GRIP_Y + SIZE.forearm + SIZE.upperArm + 24}>
           <Bone length={SIZE.torso} width={SIZE.torsoW - 2} />
 

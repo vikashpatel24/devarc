@@ -203,7 +203,7 @@ export function Hand({ r = SIZE.hand, opacity = 1 }: { r?: number; opacity?: num
 }
 
 // =========================================================================
-// Joint — rotates children around local (0,0)
+// Joint - rotates children around local (0,0)
 // =========================================================================
 
 export function Joint({
@@ -254,7 +254,7 @@ export function Rot({ deg, children }: { deg: number; children: React.ReactNode 
 }
 
 // =========================================================================
-// Composite: leg, arm — reusable chains
+// Composite: leg, arm - reusable chains
 // =========================================================================
 
 export function Leg({

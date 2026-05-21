@@ -1,4 +1,4 @@
-# DevArc — The Home Workout for Devs
+# DevArc - The Home Workout for Devs
 
 Your gym arc, run from your bedroom. A free 7-day bodyweight workout plan
 designed for software engineers who sit too much. Animated SVG demos, form
@@ -10,7 +10,7 @@ Built with Next.js 15, Tailwind, shadcn-style components, and Framer Motion.
 
 ## ✨ Features
 
-- **7 days of structured workouts** — push, pull, legs, HIIT, mobility, rest
+- **7 days of structured workouts** - push, pull, legs, HIIT, mobility, rest
 - **24+ exercises**, each with:
   - Animated SVG figure that demonstrates the movement
   - Plain-English description (what & why)
@@ -18,7 +18,7 @@ Built with Next.js 15, Tailwind, shadcn-style components, and Framer Motion.
   - "Form cues" (do this)
   - "Common mistakes" (don't do this)
   - Easier swap when applicable
-- **Dub.co-inspired UI** — dark mode, grid background, gradient text, smooth interactions
+- **Dub.co-inspired UI** - dark mode, grid background, gradient text, smooth interactions
 - **Static site, instantly deployable** to Vercel
 - **No equipment, no signup, no fluff**
 
@@ -52,7 +52,7 @@ npm i -g vercel
 vercel
 ```
 
-Or push to GitHub and import the repo at [vercel.com/new](https://vercel.com/new). Vercel auto-detects Next.js — zero config needed.
+Or push to GitHub and import the repo at [vercel.com/new](https://vercel.com/new). Vercel auto-detects Next.js - zero config needed.
 
 ---
 
@@ -82,7 +82,7 @@ devarc/
 │   ├── nav.tsx
 │   └── footer.tsx
 ├── lib/
-│   ├── utils.ts              # cn() — tailwind class merger
+│   ├── utils.ts              # cn() - tailwind class merger
 │   └── workout-data.ts       # ALL the content (days, exercises, notes)
 └── tailwind.config.ts
 ```
@@ -115,7 +115,7 @@ The animations use Framer Motion's `motion.line`, `motion.circle`, and `motion.g
 - **Dark / Light / System** theme toggle (powered by `next-themes`) in the nav
 - **System font + Geist-style monospace** for stats/labels
 - **dub.co-inspired** grid bg, radial fade, shimmering hero text, hover-lift cards, scroll-reveal sections
-- All colors flow through CSS variables in `app/globals.css` — change `--foreground`, `--background`, etc. to re-theme.
+- All colors flow through CSS variables in `app/globals.css` - change `--foreground`, `--background`, etc. to re-theme.
 
 ---
 
@@ -130,7 +130,7 @@ The animations use Framer Motion's `motion.line`, `motion.circle`, and `motion.g
 ## 🤝 Credits
 
 - UI patterns inspired by [dub.co](https://dub.co) and shadcn/ui
-- Built as a personal training tool — feel free to fork and personalize
+- Built as a personal training tool - feel free to fork and personalize
 
 **Disclaimer:** Not medical advice. Consult a doctor before starting any new exercise program.
 

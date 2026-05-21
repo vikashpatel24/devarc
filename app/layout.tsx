@@ -15,7 +15,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — ${TAGLINE}`,
+    default: `${SITE_NAME} - ${TAGLINE}`,
     template: `%s · ${SITE_NAME}`,
   },
   description: DESCRIPTION,
@@ -48,12 +48,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — ${TAGLINE}`,
+    title: `${SITE_NAME} - ${TAGLINE}`,
     description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — ${TAGLINE}`,
+    title: `${SITE_NAME} - ${TAGLINE}`,
     description: DESCRIPTION,
     creator: "@vikashpatel24",
   },

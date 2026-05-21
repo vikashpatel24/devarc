@@ -39,7 +39,7 @@ export function PushUpAnim() {
 
       {/* Whole rigid body moves up & down */}
       <motion.g animate={{ y: [0, DROP, 0] }} transition={loop(DUR)}>
-        {/* Hip pivot — torso extends to the right (horizontal) */}
+        {/* Hip pivot - torso extends to the right (horizontal) */}
         <At x={HIP_X} y={BODY_TOP_Y}>
           {/* Spine: rotate so bone extends to the right (head-ward) */}
           <Rot deg={-90}>
@@ -60,7 +60,7 @@ export function PushUpAnim() {
         </At>
       </motion.g>
 
-      {/* Arms — shoulder follows body translate, but elbow + forearm bend to keep hand on floor */}
+      {/* Arms - shoulder follows body translate, but elbow + forearm bend to keep hand on floor */}
       <motion.g animate={{ y: [0, DROP, 0] }} transition={loop(DUR)}>
         <At x={SHOULDER_X} y={BODY_TOP_Y}>
           {/* Near arm */}
@@ -109,7 +109,7 @@ export function PikePushUpAnim() {
         <Rot deg={205}>
           <Bone length={140} width={SIZE.thighW} opacity={0.6} />
         </Rot>
-        {/* Spine — animated descend */}
+        {/* Spine - animated descend */}
         <motion.g
           animate={{ rotate: [40, 65, 40] }}
           transition={loop(DUR)}
@@ -168,7 +168,7 @@ export function DiamondPushUpAnim() {
         </At>
       </motion.g>
 
-      {/* Arms close together — both nearly vertical, elbows tucked */}
+      {/* Arms close together - both nearly vertical, elbows tucked */}
       <motion.g animate={{ y: [0, DROP, 0] }} transition={loop(DUR)}>
         <At x={SHOULDER_X - 6} y={BODY_TOP_Y}>
           <Joint rotate={[-100, -90, -100]} duration={DUR}>
@@ -226,7 +226,7 @@ export function PlankAnim() {
         </At>
         {/* Forearms on floor */}
         <At x={258} y={170}>
-          {/* near upper arm — down */}
+          {/* near upper arm - down */}
           <Rot deg={0}>
             <Bone length={SIZE.upperArm + 4} width={SIZE.upperArmW} />
           </Rot>
@@ -274,7 +274,7 @@ export function ShoulderTapAnim() {
           <Bone length={SIZE.upperArm + SIZE.forearm - 6} width={SIZE.upperArmW - 1} opacity={0.55} />
         </Rot>
       </At>
-      {/* Tapping arm (near) — alternates: down/support → up tap */}
+      {/* Tapping arm (near) - alternates: down/support → up tap */}
       <At x={258} y={160}>
         <motion.g
           animate={{ rotate: [0, 0, 100, 0, 0] }}
@@ -327,7 +327,7 @@ export function HandstandAnim() {
         style={{ transformOrigin: "245px 230px" }}
         transition={loop(4)}
       >
-        {/* Hands on ground at (245, 228) — inverted body */}
+        {/* Hands on ground at (245, 228) - inverted body */}
         <At x={245} y={228}>
           {/* Up the arms */}
           <Rot deg={180}>
@@ -343,7 +343,7 @@ export function HandstandAnim() {
               <Bone length={SIZE.torso} width={SIZE.torsoW - 2} />
             </Rot>
           </At>
-          {/* Inverted legs going up to wall — tilt slightly */}
+          {/* Inverted legs going up to wall - tilt slightly */}
           <At x={0} y={-(SIZE.upperArm + SIZE.forearm + 6 + SIZE.torso)}>
             <Rot deg={195}>
               <Bone length={SIZE.thigh} width={SIZE.thighW} />
