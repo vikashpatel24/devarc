@@ -51,10 +51,54 @@
   }
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
   }
   body {
     @apply bg-background text-foreground antialiased;
-    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1, "cv11" 1;
+    font-variant-ligatures: contextual;
+    letter-spacing: -0.011em;
+  }
+
+  /* Vercel/Geist-style typography hierarchy */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
+    letter-spacing: -0.025em;
+    font-feature-settings: "ss01" 1, "ss02" 1;
+  }
+  h1 {
+    letter-spacing: -0.04em;
+    font-weight: 600;
+  }
+  h2 {
+    letter-spacing: -0.03em;
+    font-weight: 600;
+  }
+  h3, h4 {
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+  /* Tabular nums for stats, prices, counters */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  /* Mono small-caps style for labels */
+  .font-mono {
+    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "zero" 1;
+    letter-spacing: -0.005em;
+  }
+  /* Prose paragraphs feel softer */
+  p {
+    text-wrap: pretty;
+  }
+  /* Balance headlines */
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  /* Better focus states */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
   }
 }
 

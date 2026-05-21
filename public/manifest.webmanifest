@@ -1,0 +1,22 @@
+{
+  "name": "DevArc",
+  "short_name": "DevArc",
+  "description": "Your gym arc, run from your bedroom. A free 7-day home workout plan for developers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import { ArrowLeft, AlertTriangle, CheckCircle2, Flame, Lightbulb, RefreshCw, Target } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -10,6 +11,46 @@ import { exercises, getExerciseBySlug } from "@/lib/workout-data";
 
 export async function generateStaticParams() {
   return Object.values(exercises).map((e) => ({ slug: e.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const exercise = getExerciseBySlug(slug);
+  if (!exercise) return {};
+  const title = `${exercise.name} — How to do it`;
+  // first ~155 chars of description for SEO snippet sweet spot
+  const description = exercise.description.length > 158
+    ? exercise.description.slice(0, 155).trimEnd() + "…"
+    : exercise.description;
+  return {
+    title,
+    description,
+    keywords: [
+      exercise.name.toLowerCase(),
+      ...exercise.targetMuscles.map((m) => m.toLowerCase()),
+      `${exercise.category} workout`,
+      "bodyweight exercise",
+      "home workout",
+      "form guide",
+      "how to do " + exercise.name.toLowerCase(),
+    ],
+    alternates: { canonical: `/exercise/${exercise.slug}` },
+    openGraph: {
+      title: `${exercise.name} · DevArc`,
+      description,
+      url: `/exercise/${exercise.slug}`,
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${exercise.name} · DevArc`,
+      description,
+    },
+  };
 }
 
 const difficultyLabel = { 1: "Beginner", 2: "Intermediate", 3: "Advanced" } as const;

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import { ArrowLeft, ArrowRight, Clock, Flame, Repeat, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -9,6 +10,34 @@ import { days, exercises, getDayBySlug } from "@/lib/workout-data";
 
 export async function generateStaticParams() {
   return days.map((d) => ({ slug: d.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const day = getDayBySlug(slug);
+  if (!day) return {};
+  const title = `${day.name} — ${day.focus}`;
+  const description = day.blurb;
+  return {
+    title,
+    description,
+    alternates: { canonical: `/day/${day.slug}` },
+    openGraph: {
+      title: `${title} · DevArc`,
+      description,
+      url: `/day/${day.slug}`,
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} · DevArc`,
+      description,
+    },
+  };
 }
 
 const intensityVariant = {
